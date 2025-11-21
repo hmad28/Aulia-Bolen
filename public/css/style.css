@@ -1,0 +1,32 @@
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+.hamburger-line {
+  width: 20px;
+  height: 2px;
+  margin-bottom: 5px;
+  display: block;
+}
+
+.navbar-fixed {
+  position: fixed;
+  z-index: 9999;
+  background: #ffecb3;  /* sesuai amber-100 */
+  top: 0;
+  transition: all 0.3s ease-in-out;
+  backdrop-filter: blur(90px);
+  box-shadow: inset 0 -1px 0 0 rgb(0 0 0 / 0.2);
+}
+
+.hamburger-active > span:nth-child(1) {
+  transform: rotate(45deg);
+}
+
+.hamburger-active > span:nth-child(2) {
+  transform: scale(0);
+}
+
+.hamburger-active > span:nth-child(3) {
+  transform: rotate(-45deg);
+}
